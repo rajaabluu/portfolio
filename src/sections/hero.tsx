@@ -60,7 +60,7 @@ export default function HeroSection() {
               </div>
 
               {/* code */}
-              <pre className="p-4 text-sm font-mono text-white/80">
+              <pre className="p-4 text-sm font-jetbrains text-white/80">
                 {`$ whoami
 rajaanr
 
